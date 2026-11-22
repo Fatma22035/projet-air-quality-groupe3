@@ -6,3 +6,7 @@ etape,lignes_avant,lignes_apres,nan_avant,nan_apres,parametre
 05_abandon_NMHC(GT),9357,9357,16701,8258,colonnes : NMHC(GT)
 06_impute_online_NO2(GT)_kalman_exog_filter,9357,9357,1642,0,"UC niveau+24h+168h+AR1, exog PT08.S1/S3/S4,T,RH, params<=TRAIN_END"
 07_impute_online_autres_colonnes_kalman_filter,9357,9357,6616,0,"UC niveau+24h+168h+AR1, params<=TRAIN_END"
+08_entrees_causales_prevision,9357,9357,8258,0,NO2: kalman_exog_filter + indicateur ; capteurs/météo/GT: ffill ; params <= TRAIN_END
+09_features_causales,9357,9357,0,781,"46 variables, 9 groupes, H=6"
+10_jeu_train_prevision,6366,4761,5699,0,"cible t+6 dans le train, mesurée, variables complètes"
+11_jeu_val_prevision,1056,915,1571,0,"cible t+6 dans la val, mesurée, variables complètes"

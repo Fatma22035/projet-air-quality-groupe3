@@ -1,0 +1,5 @@
+baseline,bloc,n_points,MAE,MASE
+naïve saisonnière 24 h,train,4898.0,25.55,1.002
+naïve saisonnière 24 h,val,920.0,25.94,1.017
+persistance,train,4915.0,40.57,1.591
+persistance,val,920.0,40.74,1.597
