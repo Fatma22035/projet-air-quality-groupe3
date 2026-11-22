@@ -1,0 +1,8 @@
+methode,n_instants,n_non_calculable_en_temps_reel,ecart_moyen_tempsreel_vs_horsligne,ecart_max,utilisable_temps_reel
+ffill,25,0,0.0,0.0,True
+linear,25,25,,,False
+pchip,25,25,,,False
+profile (moyennes sur toute la série),25,0,10.581533848080017,32.352760736196316,False
+profile_past,25,0,0.0,0.0,True
+kalman_smoother,25,0,11.400831269184097,41.16089369957203,False
+kalman_filter,25,0,0.0,0.0,True

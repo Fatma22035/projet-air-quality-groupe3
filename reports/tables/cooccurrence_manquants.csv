@@ -1,0 +1,12 @@
+,P(col manquante | cible manquante) %,P(col manquante | cible présente) %
+CO(GT),74.7,5.9
+PT08.S1(CO),2.7,4.2
+C6H6(GT),2.7,4.2
+PT08.S2(NMHC),2.7,4.2
+NOx(GT),99.8,0.0
+PT08.S3(NOx),2.7,4.2
+PT08.S4(NO2),2.7,4.2
+PT08.S5(O3),2.7,4.2
+T,2.7,4.2
+RH,2.7,4.2
+AH,2.7,4.2

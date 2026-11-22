@@ -1,0 +1,5 @@
+dimension,indicateur,valeur
+Unicité,horodatages dupliqués / lignes dupliquées,0 / 0
+Validité,valeurs hors plage physique (hors -200),"CO(GT): 0, C6H6(GT): 0, NOx(GT): 0, NO2(GT): 0, T: 0, RH: 0, AH: 0"
+Cohérence,pas de temps observés,0 days 01:00:00: 9356
+Complétude,part de la grille horaire présente / part de cellules mesurées,100.0 % / 92.6 %

@@ -87,6 +87,23 @@ def clean(df: pd.DataFrame, drop_cols=config.DROP_COLS, log: bool = True) -> pd.
     return out
 
 
+def split(df: pd.DataFrame):
+    """Découpage chronologique train / val / test SANS gap (partie 1, imputation).
+
+    train : début -> TRAIN_END
+    val   : TRAIN_END + 1 h -> VAL_END
+    test  : VAL_END + 1 h -> fin (jamais lu pour choisir une méthode)
+    Pour la prévision (partie 2), utiliser ``split_with_gap``.
+    """
+    one_h = pd.Timedelta(hours=1)
+    train_end = pd.Timestamp(config.TRAIN_END)
+    val_end = pd.Timestamp(config.VAL_END)
+    train = df.loc[:train_end]
+    val = df.loc[train_end + one_h: val_end]
+    test = df.loc[val_end + one_h:]
+    return train, val, test
+
+
 def split_with_gap(df: pd.DataFrame, gap_hours: int | None = None):
     """Découpage chronologique train / val / test pour la PRÉVISION (partie 2).
 

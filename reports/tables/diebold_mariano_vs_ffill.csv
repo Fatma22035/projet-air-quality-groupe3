@@ -1,0 +1,57 @@
+longueur_h,methode,DM,p_value,verdict
+1,linear,-19.07,4.262025443096321e-81,meilleure que ffill
+1,pchip,-19.61,1.2548989291417625e-85,meilleure que ffill
+1,profile,11.57,5.570461750261336e-31,moins bonne que ffill
+1,profile_past,14.05,7.36563516266896e-45,moins bonne que ffill
+1,kalman_filter,-11.53,9.187293361246975e-31,meilleure que ffill
+1,kalman_smoother,-19.75,8.212799863238797e-87,meilleure que ffill
+1,kalman_exog_filter,-20.89,6.835970516866309e-97,meilleure que ffill
+1,kalman_exog_smoother,-25.03,3.127113381316007e-138,meilleure que ffill
+3,linear,-26.04,1.6854311232914725e-149,meilleure que ffill
+3,pchip,-26.55,2.7327769754305405e-155,meilleure que ffill
+3,profile,0.92,0.35760890884445284,pas de différence significative
+3,profile_past,5.54,3.066429812491951e-08,moins bonne que ffill
+3,kalman_filter,-21.0,7.143194136325291e-98,meilleure que ffill
+3,kalman_smoother,-29.87,5.222926731227003e-196,meilleure que ffill
+3,kalman_exog_filter,-31.12,1.2054364470041041e-212,meilleure que ffill
+3,kalman_exog_smoother,-36.5,1.0020984954864178e-291,meilleure que ffill
+6,linear,-26.12,2.0492627229230241e-150,meilleure que ffill
+6,pchip,-26.85,8.844970369200416e-159,meilleure que ffill
+6,profile,-7.57,3.7359025646619985e-14,meilleure que ffill
+6,profile_past,-3.0,0.0026776586224853565,meilleure que ffill
+6,kalman_filter,-26.38,2.2765144074593076e-153,meilleure que ffill
+6,kalman_smoother,-33.71,3.8343534468886214e-249,meilleure que ffill
+6,kalman_exog_filter,-38.26,0.0,meilleure que ffill
+6,kalman_exog_smoother,-42.38,0.0,meilleure que ffill
+12,linear,-24.22,1.4798458471957068e-129,meilleure que ffill
+12,pchip,-24.05,8.244860479919551e-128,meilleure que ffill
+12,profile,-26.64,2.2013166907225972e-156,meilleure que ffill
+12,profile_past,-22.5,4.458849485868488e-112,meilleure que ffill
+12,kalman_filter,-37.7,0.0,meilleure que ffill
+12,kalman_smoother,-42.37,0.0,meilleure que ffill
+12,kalman_exog_filter,-48.47,0.0,meilleure que ffill
+12,kalman_exog_smoother,-51.09,0.0,meilleure que ffill
+24,linear,-8.11,5.029519940085711e-16,meilleure que ffill
+24,pchip,-5.86,4.5777389817031925e-09,meilleure que ffill
+24,profile,-21.3,1.066826290365546e-100,meilleure que ffill
+24,profile_past,-18.03,1.0803554709805126e-72,meilleure que ffill
+24,kalman_filter,-31.75,2.720749828583915e-221,meilleure que ffill
+24,kalman_smoother,-33.82,8.708268064613018e-251,meilleure que ffill
+24,kalman_exog_filter,-40.94,0.0,meilleure que ffill
+24,kalman_exog_smoother,-42.99,0.0,meilleure que ffill
+72,linear,-6.96,3.411961169646083e-12,meilleure que ffill
+72,pchip,-5.09,3.5970854687886127e-07,meilleure que ffill
+72,profile,-17.73,2.5098690116359592e-70,meilleure que ffill
+72,profile_past,-15.87,9.515955423354167e-57,meilleure que ffill
+72,kalman_filter,-20.35,4.91121093067619e-92,meilleure que ffill
+72,kalman_smoother,-21.7,2.0471688411896346e-104,meilleure que ffill
+72,kalman_exog_filter,-25.0,5.719364477656666e-138,meilleure que ffill
+72,kalman_exog_smoother,-26.69,6.215129972455364e-157,meilleure que ffill
+168,linear,-3.97,7.330622973457843e-05,meilleure que ffill
+168,pchip,-3.78,0.00015688594137537183,meilleure que ffill
+168,profile,-12.2,3.1101721140467627e-34,meilleure que ffill
+168,profile_past,-11.05,2.22240399725139e-28,meilleure que ffill
+168,kalman_filter,-13.86,1.0739315815132197e-43,meilleure que ffill
+168,kalman_smoother,-14.65,1.291173992622544e-48,meilleure que ffill
+168,kalman_exog_filter,-16.57,1.0882229867578885e-61,meilleure que ffill
+168,kalman_exog_smoother,-17.56,4.591388237142116e-69,meilleure que ffill

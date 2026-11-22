@@ -1,0 +1,8 @@
+etape,lignes_avant,lignes_apres,nan_avant,nan_apres,parametre
+01_lecture_csv_lignes_vides_retirees,9471,9357,20652,0,"sep=';' decimal=','"
+02_code_-200_vers_NaN,9357,9357,0,16701,code manquant = -200
+03_doublons_horodatage_retires,9357,9357,16701,16701,keep=first
+04_grille_horaire_reguliere,9357,9357,16701,16701,asfreq(1h)
+05_abandon_NMHC(GT),9357,9357,16701,8258,colonnes : NMHC(GT)
+06_impute_online_NO2(GT)_kalman_exog_filter,9357,9357,1642,0,"UC niveau+24h+168h+AR1, exog PT08.S1/S3/S4,T,RH, params<=TRAIN_END"
+07_impute_online_autres_colonnes_kalman_filter,9357,9357,6616,0,"UC niveau+24h+168h+AR1, params<=TRAIN_END"
