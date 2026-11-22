@@ -15,8 +15,8 @@ codées −200.
 ## Lancer (une seule commande)
 
 ```bash
-git clone https://github.com/Fatma22035/projet-air-quality-group3.git
-cd projet-air-quality-group3
+git clone https://github.com/Fatma22035/projet-air-quality-groupe3.git
+cd projet-air-quality-groupe3
 make all
 ```
 
