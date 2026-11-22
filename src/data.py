@@ -87,10 +87,18 @@ def clean(df: pd.DataFrame, drop_cols=config.DROP_COLS, log: bool = True) -> pd.
     return out
 
 
-def split(df: pd.DataFrame):
-    """Découpage chronologique train / val / test selon config (sans le gap,
-    que la partie 2 applique au moment de construire les cibles à 6 h)."""
-    train = df.loc[: config.TRAIN_END]
-    val = df.loc[pd.Timestamp(config.TRAIN_END) + pd.Timedelta(hours=1): config.VAL_END]
-    test = df.loc[pd.Timestamp(config.VAL_END) + pd.Timedelta(hours=1):]
+def split_with_gap(df: pd.DataFrame, gap_hours: int | None = None):
+    """Découpage chronologique train / val / test pour la PRÉVISION (partie 2).
+
+    Un gap de ``gap_hours`` heures est retiré au début de val et au début
+    de test : aucun lag ni aucune cible à t+HORIZON ne peut chevaucher
+    deux blocs. ``split()`` (sans gap) reste utilisé par la partie 1.
+    """
+    gap = pd.Timedelta(hours=config.GAP_HOURS if gap_hours is None else gap_hours)
+    one_h = pd.Timedelta(hours=1)
+    train_end = pd.Timestamp(config.TRAIN_END)
+    val_end = pd.Timestamp(config.VAL_END)
+    train = df.loc[:train_end]
+    val = df.loc[train_end + gap + one_h: val_end]
+    test = df.loc[val_end + gap + one_h:]
     return train, val, test
