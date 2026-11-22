@@ -2,6 +2,8 @@
 
 Master DEML · SupNum · Module AML313 (séries temporelles de capteurs IoT)
 
+📄 **Article :** [`reports/article.pdf`](reports/article.pdf)
+
 Binôme : Ahmedou Bemba Ahmedou Salem (22024) · Vatma El Wavi (22035)
 
 **Question métier :** combler les trous de façon fiable, puis prévoir le NO₂ à 6 h.
