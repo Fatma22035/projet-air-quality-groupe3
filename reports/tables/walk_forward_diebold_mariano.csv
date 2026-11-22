@@ -1,0 +1,6 @@
+A,B,MAE_A,MAE_B,DM,p_value,verdict
+ridge,naïve saisonnière 24 h,21.286077373821733,27.530801475048467,-8.5,1.867178100214849e-17,A meilleur
+gbm,naïve saisonnière 24 h,21.18230746151768,27.530801475048467,-8.05,8.483226414062925e-16,A meilleur
+gbm,ridge,21.18230746151768,21.286077373821733,-0.26,0.7973091899496795,pas de différence significative
+gbm sans capteurs bruts,ridge,21.135025459916836,21.286077373821733,-0.36,0.7170770235422084,pas de différence significative
+gbm sans capteurs bruts,gbm,21.135025459916836,21.18230746151768,-0.4,0.6871205529881194,pas de différence significative

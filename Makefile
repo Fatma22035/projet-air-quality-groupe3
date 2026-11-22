@@ -10,7 +10,7 @@ NBEXEC  = $(PY) -m nbconvert --to notebook --execute --inplace \
 
 .PHONY: all venv install data test imputation prevision clean help
 
-all: install data imputation prevision        ## tout : environnement, données, notebooks
+all: install data test imputation prevision   ## tout : environnement, données, tests, notebooks
 	@echo "OK : figures dans reports/figures, tableaux dans reports/tables, journal reports/prep_log.csv"
 
 help:                                          ## liste des cibles
@@ -29,16 +29,15 @@ install: venv                                  ## environnement figé (requireme
 data: install                                  ## télécharge AirQualityUCI.csv si absent
 	$(PY) -c "from src.data import download; print(download())"
 
-test: install data                             ## tests anti-fuite (causalité, masquage)
-	@if [ -d tests ]; then $(PY) -m pytest -q tests; else echo "tests/ absent"; fi
+test: install data                             ## tests anti-fuite (imputation et features causales)
+	$(PY) -m pytest -q tests
 
 imputation: install data                       ## partie 1 (Ahmedou) : diagnostic, imputation, dérive
 	rm -f reports/prep_log.csv
-	$(NBEXEC) notebooks/02_imputation.ipynb
+	$(NBEXEC) notebooks/01_diagnostic_imputation.ipynb
 
-prevision: install data                        ## partie 2 (Vatma) : exécutée si le notebook existe
-	@if [ -f notebooks/03_prevision.ipynb ]; then $(NBEXEC) notebooks/03_prevision.ipynb; \
-	else echo "notebooks/03_prevision.ipynb absent (partie 2 pas encore fusionnée)"; fi
+prevision: install data                        ## partie 2 (Vatma) : features, modèles, validation, test final
+	$(NBEXEC) notebooks/02_prevision.ipynb
 
 clean:                                         ## supprime les sorties régénérables
 	rm -rf reports/figures/*.png reports/tables/*.csv reports/prep_log.csv .pytest_cache
