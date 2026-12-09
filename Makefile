@@ -8,10 +8,13 @@ PIP     = $(VENV)/bin/pip
 NBEXEC  = $(PY) -m nbconvert --to notebook --execute --inplace \
           --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=aml313
 
-.PHONY: all venv install data test imputation prevision clean help
+.PHONY: all demo venv install data test imputation prevision clean help
 
 all: install data test imputation prevision   ## tout : environnement, données, tests, notebooks
 	@echo "OK : figures dans reports/figures, tableaux dans reports/tables, journal reports/prep_log.csv"
+
+demo:                                          ## version rapide pour la soutenance (5 répétitions au lieu de 30)
+	AML_FAST=1 $(MAKE) all
 
 help:                                          ## liste des cibles
 	@grep -E '^[a-z]+:.*##' Makefile | sed 's/:.*##/ :/'
